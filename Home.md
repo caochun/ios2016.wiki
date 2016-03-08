@@ -2,13 +2,13 @@ Welcome to the ios2016 wiki!
 
 - iOS Technology Overview
 - [App Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html) 
-- View Programming Guide for iOS
-- View Controller Programming Guide for iOS
-- View Controller Catalog for iOS
-- App Distribution Guide
-- App Distribution Quick Start
-- Networking Overview
-- Location and Maps Programming Guide
+- [View Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/WindowsViews/Conceptual/ViewPG_iPhoneOS/Introduction/Introduction.html)
+- [View Controller Programming Guide for iOS](https://developer.apple.com/library/ios/featuredarticles/ViewControllerPGforiPhoneOS/index.html)
+- [View Controller Catalog for iOS]()
+- [App Distribution Guide](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Introduction/Introduction.html)
+- [App Distribution Quick Start]()
+- [Networking Overview](https://developer.apple.com/library/ios/documentation/NetworkingInternetWeb/Conceptual/NetworkingOverview/Introduction/Introduction.html)
+- [Location and Maps Programming Guide](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/Introduction/Introduction.html)
 - Auto Layout Guide
 - Quartz 2D Programming Guide
 - iOS Human Interface Guidelines
