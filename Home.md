@@ -37,6 +37,7 @@ Welcome to the ios2016 wiki!
 - [OpenGL ES Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/Introduction/Introduction.html) ---[周浩](https://github.com/Zhouxiaohao/OpenGL-ES-Programming-Guide-for-iOS/wiki)
 - [CloudKit Quick Start](https://developer.apple.com/library/ios/documentation/DataManagement/Conceptual/CloudKitQuickStart/Introduction/Introduction.html) ---[常欣宇](https://github.com/Dineket/CloudKit-Quick-Start/wiki)
 - [Core Image Programming Guide](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Conceptual/CoreImaging/ci_intro/ci_intro.html)
+---[朱阮诚](https://github.com/15850536559/Core-Image-Programming-Guide/wiki)
 - [On-Demand Resources Guide](https://developer.apple.com/library/ios/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/index.html) ---[胡翔](https://github.com/15850593670/On-Demand-Resources-Guide/wiki)
 - [Core Data Programming Guide](https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/CoreData/index.html)
  ---[庞博](https://github.com/bopang95/Core-Data-Programming-Guide/wiki)
