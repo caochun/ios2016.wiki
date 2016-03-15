@@ -1,6 +1,8 @@
 Welcome to the ios2016 wiki!
 
 - [iOS Technology Overview](https://developer.apple.com/library/prerelease/ios/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/Introduction/Introduction.html)
+- [Performance Overview](https://developer.apple.com/library/ios/documentation/Performance/Conceptual/PerformanceOverview/Introduction/Introduction.html) ---[李珺]()
+- [Notification Programming TopicsNotification Programming Topics](https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/Notifications/Introduction/introNotifications.html) ---[张来]()
 - [App Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html) ---[夏赅](https://github.com/xiagai/App-Progamming-Guide-for-iOS/wiki)
 - [View Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/WindowsViews/Conceptual/ViewPG_iPhoneOS/Introduction/Introduction.html)
 ---[翟微](https://github.com/Zavier9547/View-Programming-Guide-for-iOS/wiki)
