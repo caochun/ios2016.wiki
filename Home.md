@@ -8,7 +8,7 @@ Welcome to the ios2016 wiki!
  ---[杨月洋](https://github.com/tribadboy/View-Controller-Programming-Guide-for-iOS/wiki)
 - [View Controller Catalog for iOS](https://developer.apple.com/library/prerelease/ios/documentation/WindowsViews/Conceptual/ViewControllerCatalog/Introduction.html) ---[顾峥](https://github.com/edward3862/View-Controller-Catalog-for-iOS/wiki)
 - [App Distribution Guide](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Introduction/Introduction.html) ---[周晓伟](https://github.com/xiaoheizhou3/APP-Distributi-Guide/wiki)
-- [App Distribution Quick Start](https://developer.apple.com/library/prerelease/tvos/documentation/IDEs/Conceptual/AppStoreDistributionTutorial/Introduction/Introduction.html) ---[周晓伟](https://github.com/xiaoheizhou3/APP-Distributi-Guide/wiki)
+- [App Distribution Quick Start](https://developer.apple.com/library/prerelease/tvos/documentation/IDEs/Conceptual/AppStoreDistributionTutorial/Introduction/Introduction.html) ---[段雯雯](https://github.com/WenwenNJU/iCloud-Programming-Guide-for-Core-Data/wiki)
 - [Networking Overview](https://developer.apple.com/library/ios/documentation/NetworkingInternetWeb/Conceptual/NetworkingOverview/Introduction/Introduction.html) ---[查鹏](https://github.com/LoversWantToBeLeftAlone/Networking-Overview/wiki)
 - [Location and Maps Programming Guide](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/Introduction/Introduction.html) ---[黄玟钦](https://github.com/vincenthng/Location-and-Maps-Programming-Guide/wiki)
 - [Auto Layout Guide](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/AutolayoutPG/index.html)
