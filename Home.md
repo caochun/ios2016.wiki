@@ -1,13 +1,13 @@
 Welcome to the ios2016 wiki!
 
-- [iOS Technology Overview](https://developer.apple.com/library/prerelease/ios/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/Introduction/Introduction.html)
+- [iOS Technology Overview](https://developer.apple.com/library/prerelease/ios/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/Introduction/Introduction.html) ---[李祖明](https://github.com/Lokiscripter/iOS-Technology-Overview/wiki)
 - [App Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html) ---[夏赅](https://github.com/xiagai/App-Progamming-Guide-for-iOS/wiki)
 - [View Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/WindowsViews/Conceptual/ViewPG_iPhoneOS/Introduction/Introduction.html)
 ---[翟微](https://github.com/Zavier9547/View-Programming-Guide-for-iOS/wiki)
 - [View Controller Programming Guide for iOS](https://developer.apple.com/library/ios/featuredarticles/ViewControllerPGforiPhoneOS/index.html)
  ---[杨月洋](https://github.com/tribadboy/View-Controller-Programming-Guide-for-iOS/wiki)
 - [View Controller Catalog for iOS](https://developer.apple.com/library/prerelease/ios/documentation/WindowsViews/Conceptual/ViewControllerCatalog/Introduction.html) ---[顾峥](https://github.com/edward3862/View-Controller-Catalog-for-iOS/wiki)
-- [App Distribution Guide](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Introduction/Introduction.html)
+- [App Distribution Guide](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Introduction/Introduction.html) ---[周晓伟](https://github.com/xiaoheizhou3/APP-Distributi-Guide/wiki)
 - [App Distribution Quick Start](https://developer.apple.com/library/prerelease/tvos/documentation/IDEs/Conceptual/AppStoreDistributionTutorial/Introduction/Introduction.html) ---[周晓伟](https://github.com/xiaoheizhou3/APP-Distributi-Guide/wiki)
 - [Networking Overview](https://developer.apple.com/library/ios/documentation/NetworkingInternetWeb/Conceptual/NetworkingOverview/Introduction/Introduction.html) ---[查鹏](https://github.com/LoversWantToBeLeftAlone/Networking-Overview/wiki)
 - [Location and Maps Programming Guide](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/Introduction/Introduction.html) ---[黄玟钦](https://github.com/vincenthng/Location-and-Maps-Programming-Guide/wiki)
